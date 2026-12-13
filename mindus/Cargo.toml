@@ -1,6 +1,6 @@
 [package]
 name = "mindus"
-version = "5.0.46"
+version = "5.0.47"
 edition = "2024"
 description = "A library for working with mindustry data formats (eg schematics and maps) (fork of plandustry)"
 authors = [
@@ -16,7 +16,7 @@ rust-version = "1.85"
 
 [dependencies]
 flate2 = "1.1"
-base64 = "0.22"
+base64 = "0.23"
 paste = "1.0"
 strconv = "0.1"
 amap = "0.1"
@@ -31,7 +31,7 @@ fimg = { version = "0.4.56", features = [
   "save",
 ], default-features = false }
 atools = "0.1.11"
-either = "1.17.0"
+either = "1.19.0"
 implicit-fn = "0.1.0"
 lower = "0.2.1"
 car = "0.1.4"
@@ -47,8 +47,8 @@ fimg = { version = "0.4.56", features = [
   "blur",
   "save",
 ], default-features = false }
-walkdir = "2"
-rand = "0.10.2"
+walkdir = "3"
+rand = "0.10.5"
 
 [[bin]]
 name = "mindus"

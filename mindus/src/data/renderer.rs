@@ -360,6 +360,7 @@ impl Renderable for Map {
                     Type::MetalTiles10,
                     Type::MetalTiles11,
                     Type::MetalTiles12,
+                    Type::MetalTiles13,
                 ]
                 .contains(&tile.floor)
                 {
